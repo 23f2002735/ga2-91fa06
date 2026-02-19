@@ -1,7 +1,8 @@
 {
   "name": "ga2-91fa06",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": {}
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/uv:1": {}
   },
   "customizations": {
     "vscode": {
